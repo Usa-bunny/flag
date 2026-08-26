@@ -11,7 +11,7 @@ This project demonstrates fetch api
 1. Clone the repository:
 ~~~bash
 git clone https://github.com/Usa-bunny/Usaflag.git
-cd Guest-number-game
+cd Usaflag
 ~~~
 2. Open `index.html` in your browser.
 
